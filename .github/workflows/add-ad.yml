@@ -1,0 +1,19 @@
+name: Add ad script
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Insert script into every HTML file
+        run: |
+          grep -L "ad.js" -r --include=*.html . | xargs -r sed -i 's#</body>#<script src="/ad.js" defer></script></body>#'
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Add first-click script" || exit 0
+          git push
