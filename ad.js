@@ -1,5 +1,5 @@
 (function () {
-  var URL = 'https://polymarket.com?via=sreehari-s';
+  var URL = 'https://r.navi.com/fFEVkB';
   var KEY = 'sh_ad_last';
   var HOURS = 24; // show again only after this many hours
 
