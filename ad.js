@@ -1,5 +1,5 @@
 (function () {
-  var URL = 'https://r.navi.com/fFEVkB';
+  var URL = 'https://go.treg.to/sreehari-s';
   var KEY = 'sh_ad_last';
   var HOURS = 24; // show again only after this many hours
 
