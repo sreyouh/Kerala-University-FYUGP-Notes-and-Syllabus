@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testing Treg Smart Router from my phone | Sreeharis</title>
+<meta name="description" content="A student developer benchmarks Treg Smart Router against Claude web search to see if students can find Science Hub experiments.">
+<link rel="canonical" href="https://sreeharis.in/treg-smart-router.html">
+<link rel="icon" type="image/png" href="espace.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,sans-serif;background:#fff;color:#2b2f3a;line-height:1.85;font-size:1.02rem}
+.w{max-width:720px;margin:0 auto;padding:18px 20px 70px}a{color:#3b5bff;overflow-wrap:anywhere}
+nav{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #ececf2;margin-bottom:28px;font-weight:600;font-size:.92rem}nav a{text-decoration:none}
+h1,h2,h3{font-family:Georgia,serif;color:#0d0f14;line-height:1.25}h1{font-size:2.05rem;margin-bottom:14px}h2{font-size:1.5rem;margin:44px 0 14px}h3{font-size:1.15rem;margin:26px 0 8px}
+p,ol,ul{margin-bottom:18px}ol,ul{padding-left:22px}.m{color:#767c8c;font-size:.88rem}
+.by{display:flex;gap:12px;align-items:center;margin-bottom:22px}.by img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:60% 30%;margin:0;border:0}
+.note{background:#f5f6ff;border-radius:12px;padding:14px 16px;font-size:.93rem;margin-bottom:22px}
+blockquote{border-left:4px solid #3b5bff;background:#f7f8fb;padding:16px;margin-bottom:18px}
+img{display:block;max-width:100%;height:auto;margin:10px auto 8px;border:1px solid #e6e7ee;border-radius:14px}
+figcaption{text-align:center;color:#767c8c;font-size:.84rem;margin-bottom:24px}
+img.logo{width:170px;border:0;border-radius:0;margin:0 0 18px}
+.t{overflow-x:auto;margin-bottom:22px;border:1px solid #e6e7ee;border-radius:12px}table{border-collapse:collapse;width:100%;font-size:.84rem}
+th,td{padding:10px 8px;text-align:left;border-bottom:1px solid #e6e7ee}th{background:#f5f6ff}
+.card{display:block;border:1px solid #e6e7ee;border-radius:18px;padding:22px;color:inherit;text-decoration:none;box-shadow:0 12px 30px -18px rgba(20,25,60,.25)}.card h2{margin:6px 0 10px}.card b{color:#3b5bff}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><a href="index.html">← sreeharis.in</a><a href="blog.html">Blog</a></nav>
+<img class="logo" src="treg.png" alt="Treg logo">
+<h1>I tested Treg Smart Router from my phone to see if students can find my science experiments</h1>
+<div class="by"><img src="portfolioimg.jpg" alt="Sreehari"><div><b>Sreehari</b><div class="m">Science student and developer · January 2027 · 8 min read</div></div></div>
+<div class="note">Disclosure: this article is my entry for Treg’s bounty, and the Treg link in it is my affiliate link.</div>
+<p>I’m a science student and a developer, and I built a platform called Science Hub under my domain sreeharis.in. This is the story of how I tried to find out something very simple: when a student searches for an experiment, can they actually find mine?</p>
+<p>I did the whole thing from my phone, because I don’t have a computer. I compared two ways of searching, one through Treg Smart Router and one through the web search built into Claude. Some results were encouraging and some were not, and I have put both here.</p>
+<h2>Why I built Science Hub</h2>
+<p>Most students don’t get lab access whenever they want it. A practical class has a fixed time, the apparatus is shared, and if you did not understand what was happening to the reading on the meter, there is usually no second chance that day.</p>
+<p>I wanted a place where a student can try an experiment online for free, before going to the lab or after coming back. You can change a value, watch what happens, make a mistake and start again. It does not replace a real lab, where you learn to handle the apparatus. It helps you get the basic idea of how an experiment works.</p>
+<p>That is why I built it. The experiments include:</p>
+<ul><li>Ohm’s law and LED characteristics</li><li>P-N junction, Zener diode and solar cell I-V characteristics</li><li>Convex lens, prism refraction and Young’s double slit</li><li>Rutherford gold foil scattering</li><li>Acid-base titration, pH indicator, flame test and paper chromatography</li><li>Electrolysis of water and the simple pendulum</li></ul>
+<p>Take the Zener diode page as an example. You can choose the Zener voltage and the temperature, move the applied voltage, and watch the curve being drawn. There is also a voltage regulator mode, where you change the input voltage, the series resistor and the load, and see whether the output stays steady.</p>
+<h2>The problem nobody tells you about</h2>
+<p>Building a page is one thing. Being found is another. If a student types the name of an experiment into Google and my page is not in the results, they will never know it exists, however much work went into it.</p>
+<p>When you search for your own site, it is easy to fool yourself. You may type your own name, or words that only you would use. A student does not do that. A student types something like “Ohm’s law virtual experiment” and opens whatever comes up first. So I had to search the way a student searches.</p>
+<h2>What the challenge asked</h2>
+<p>Treg has a challenge: point your agent at treg.to/llms.txt and compare Treg Router with your current data provider on cost and quality. I don’t pay for any data provider. What I normally use is the web search inside Claude, so I took that as my current one.</p>
+<h3>What is Smart Router?</h3>
+<p>Smart Router is Treg’s routing layer. I don’t have to choose a search provider myself. I call one tool, and Treg picks a provider behind it, and moves to another if one fails. Treg also lists free versions of some tools, marked with :free at the end of the name. I used only that.</p>
+<h2>Setting it up on a phone</h2>
+<p>I expected this to be the hard part, but it was not.</p>
+<ul><li>I created a Treg account.</li><li>In Claude, I added Treg as a custom connector with the address https://treg.to/mcp/</li><li>I signed in to Treg and approved access.</li></ul>
+<p>I didn’t have to paste an API key, install anything or add a card. On the free Claude plan you get one custom connector, so keep that in mind before using it on Treg.</p>
+<figure><img src="connected.png" alt="Treg connected in Claude"><figcaption>Treg added as a custom connector, showing Connected.</figcaption></figure>
+<h2>The prompt</h2>
+<p>I kept it in one message, with the three experiments I wanted to check and the things I wanted compared.</p>
+<blockquote>Read treg.to/llms.txt. Benchmark Treg Smart Router (treg.google.serp.organic:free) against your built-in web search for these queries: zener diode characteristics simulation, Ohm’s law virtual experiment, Rutherford gold foil experiment simulation. Compare cost, results returned, relevance and whether sreeharis.in appears. Use only free calls.</blockquote>
+<figure><img src="prompt.png" alt="The benchmark prompt"><figcaption>The exact prompt I sent.</figcaption></figure>
+<p>I chose these three because one is from electronics, one is the first circuit law most of us learn, and one is the experiment that changed how we picture the atom. I also added “use only free calls”, so that nothing would be spent by mistake.</p>
+<h2>The results</h2>
+<p>Here is the summary of what came back.</p>
+<div class="t"><table><tr><th>Query</th><th>Treg Router (free)</th><th>Claude web search</th></tr><tr><td>Zener: results</td><td>8</td><td>10</td></tr><tr><td>Zener: top result</td><td>Virtual lab</td><td>Slide deck</td></tr><tr><td>Zener: sreeharis.in</td><td>Position 9 (top-20 search)</td><td>Not in its 10</td></tr><tr><td>Ohm’s law: results</td><td>7</td><td>10</td></tr><tr><td>Ohm’s law: top result</td><td>Virtual lab</td><td>PDF lab sheet</td></tr><tr><td>Ohm’s law: sreeharis.in</td><td>Not in results</td><td>Not in results</td></tr><tr><td>Rutherford: results</td><td>10</td><td>16</td></tr><tr><td>Rutherford: top result</td><td>PhET simulation</td><td>Textbook chapter</td></tr><tr><td>Rutherford: sreeharis.in</td><td>Not in results</td><td>Not in results</td></tr></table></div>
+<figure><img src="table.png" alt="Comparison result in the chat"><figcaption>The comparison as it appeared in my chat.</figcaption></figure>
+<h3>Zener diode</h3>
+<p>Treg returned 8 results when asked for 10, and its first result was a virtual lab. Claude’s search returned 10, and its first was a slide deck.</p>
+<p>Because my page was not in the first eight, a second Treg search asked for 20 results. My Zener simulation was there at position 9.</p>
+<h3>Ohm’s law</h3>
+<p>Treg returned 7 results, and the first was a virtual lab. Claude’s search returned 10, and the first was a PDF lab sheet. My page was in neither.</p>
+<h3>Rutherford gold foil</h3>
+<p>Treg returned 10 results, with a PhET simulation first. Claude’s search returned 16, beginning with a textbook chapter. Again, my page did not appear.</p>
+<h2>Cost</h2>
+<p>The Treg calls showed a cost of $0.00, because I used only the free version of the tool. Claude’s search did not show me any price per search, as it came with my chat. So I can’t say Treg saved me money in this test. What I can say is that I got Google results without paying anything.</p>
+<h2>Quality</h2>
+<p>For what I needed, Treg was more useful. In all three searches, its first result was something a student can actually try. Claude’s search put reading material at the top.</p>
+<p>The other thing I valued was the position number. “My page is somewhere on Google” is a feeling. “My Zener page is at position 9 for this search in India” is something I can write down and check again next week.</p>
+<h2>Where Treg did not win</h2>
+<p>I don’t want this to read like everything was perfect. Claude’s search returned more results in every query, and it had more PDFs and papers. If I were preparing theory notes or writing a report, that could be the better list. Treg also returned only 7 or 8 results in two searches where I had asked for 10.</p>
+<p>The test itself is not perfectly equal. Treg searched Google India, while Claude’s web search is US-only. I judged relevance from titles and links, without opening every page. Rankings change from day to day and can differ on your own phone. And three queries is a very small test, so please treat it as one student’s check and not a final verdict.</p>
+<h2>What I changed on the Zener page</h2>
+<p>Zener was the page I had worked on, so these are the changes that were already live.</p>
+<ul><li>I made the title shorter and clearer: “Zener Diode Characteristics Simulation | Free Virtual Lab”.</li><li>I added viva questions, on why a Zener is used in reverse bias, why a series resistor is needed, and how Zener and avalanche breakdown differ.</li><li>I removed a second canonical tag that pointed to a different address of the same page.</li></ul>
+<p>While the file was being edited, Claude also found a bug in the simulator: just below breakdown, the current was coming out in the wrong direction. That is now fixed. It was not something Treg found, but I would not have looked at the page so closely without this check.</p>
+<p>I am not claiming these changes caused the position. I have no fair before and after comparison for this search, so it is too early to say.</p>
+<h2>If you want to try the same thing</h2>
+<ul><li>Write three searches the way a stranger would type them, without your brand name.</li><li>Ask for the :free version of the tool, and ask for 20 results, so you don’t miss a page just below the top ten.</li><li>Note the date and your position for each search.</li><li>Change one page, wait, and search again.</li><li>Write down what did not work too.</li></ul>
+<h2>What I will do next</h2>
+<p>Ohm’s law and Rutherford did not appear at all, so those are the next pages I will work on. I want clearer titles, a short explanation of the procedure and some viva questions on each, because that is what a student looks for the night before a practical. After some days I will run the same searches again and see what changed.</p>
+<p>For a student developer who works only with a phone, being able to check real search results for free is very helpful. Before this I was only hoping students could find my experiments. Now I can check it.</p>
+<p>You can try Treg here (affiliate link): <a href="https://go.treg.to/sreehari-s" rel="sponsored noopener">https://go.treg.to/sreehari-s</a></p>
+<p>And if you are a student, try the experiments at <a href="sciencehub.html">Science Hub</a> and tell me what is confusing or broken. That helps me more than anything.</p>
+</div>
+</body>
+</html>
